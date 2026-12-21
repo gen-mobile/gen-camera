@@ -35,6 +35,13 @@ no camera.
 Python 3 only. The `image`, `mac` and `v4l2` inputs need
 [ffmpeg](https://ffmpeg.org/); the test card needs nothing.
 
+ffmpeg is not part of this repository: the source runs the `ffmpeg` command
+that you installed (Homebrew, apt), as a separate program, for one frame at
+a time. Nothing here bundles, copies or links ffmpeg or its libraries
+(libav*), so ffmpeg's licence (LGPL, or GPL for some builds) puts no
+conditions on this repository's code. If you redistribute ffmpeg together
+with it, ffmpeg's own licence applies to that copy.
+
 ## Running it
 
 gen on QEMU (from a gen checkout, kernel built):
