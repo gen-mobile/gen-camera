@@ -1,6 +1,6 @@
 # gen-camera
 
-The camera for [gen](https://github.com/chigichan24/gen): frame sources
+The camera for [gen](https://github.com/gen-mobile/gen): frame sources
 that answer gen's `camera#capture`, and a checker for them.
 
 gen has the camera as two device Functions, `camera#info` and
@@ -10,11 +10,11 @@ sensor), keeps each photo in its own memory, and gives the model only a
 pixels come from is a **frame source** on the other end of a link, speaking
 `gen-camera/1`. This repository holds the frame sources. The protocol and
 gen's side are defined in gen's
-[docs/camera.md](https://github.com/chigichan24/gen/blob/main/docs/camera.md).
+[docs/camera.md](https://github.com/gen-mobile/gen/blob/main/docs/camera.md).
 
 gen-camera is one of gen's official per-capability packages (`gen-XXX`).
 How packages are grouped ("sensors", "media") is up to
-[gen-registry](https://github.com/chigichan24/gen-registry)'s index, not
+[gen-registry](https://github.com/gen-mobile/gen-registry)'s index, not
 an abstract layer in gen. The camera Functions are device Functions, so
 they are never shipped in a registry bundle; a Cell that wants a photo is
 granted `camera#capture`, and the registry refuses it on a device that has
@@ -22,7 +22,7 @@ no camera.
 
 | Typed "写真を撮って" | After "許可する" |
 | --- | --- |
-| ![gen asks for the camera](https://raw.githubusercontent.com/chigichan24/gen/main/docs/images/camera-permission.png) | ![The photo on screen](https://raw.githubusercontent.com/chigichan24/gen/main/docs/images/camera-photo.png) |
+| ![gen asks for the camera](https://raw.githubusercontent.com/gen-mobile/gen/main/docs/images/camera-permission.png) | ![The photo on screen](https://raw.githubusercontent.com/gen-mobile/gen/main/docs/images/camera-photo.png) |
 
 ## What is here
 

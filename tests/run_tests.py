@@ -3,7 +3,7 @@
 
 1. tools/camera_check.py against the source with each input this machine
    has: the test card always, a generated image if ffmpeg is installed.
-2. With --gen PATH (a checkout of github.com/chigichan24/gen, kernel
+2. With --gen PATH (a checkout of github.com/gen-mobile/gen, kernel
    built): boot gen on QEMU with this source on its camera link, type
    "写真を撮って" to the fake model, allow the camera on gen's prompt, and
    check that the photo is on screen.
